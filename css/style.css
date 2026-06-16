@@ -1,0 +1,17 @@
+ .titulo {
+    text-align: center;
+    margin: 40px 0 40px 0;
+    border: 2px dashed black;
+    padding: 10px;
+  
+}
+footer {
+    background-color: gray;
+    color: white;
+    padding: 20px;
+}
+.produto-item{
+    color:rgba(156, 13, 13, 0.781);
+    font-weight: bold;
+
+}

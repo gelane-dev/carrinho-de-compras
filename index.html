@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="img/carrinho-logo.png" type="logo">
+    <title>lojinha da unidade</title>
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+<div class="container">
+<h1 class="titulo">lojinha da unidade</h1>
+
+<table class="table table-hover">
+<thead>
+    <tr>
+        <th>Imagem</th>
+        <th>Produto</th>
+        <th>Preço unitário</th>
+        <th>Qtd</th>
+        <th>Total</th>
+    </tr>
+</thead>
+
+<tbody>
+    <tr>
+        <td><img src="img/smartphone.jpeg" alt="produto 1" width="200"></td>
+        <td>
+        <div>iphone 15</div>
+        <div><span class="produto-item">codigo:</span>374242637</div>
+        <div><span class="produto-item">cor:</span>cinza/preto</div>
+        </td>
+        <td id="valor_1">R$2.000</td>
+        <td>
+        <span class="badge bg-danger" onclick="alterarqtd(1, '-')"><i class="bi bi-dash-square"></i></span>
+        <span id="qtd_1">0</span>
+        <span class="badge bg-success" onclick="alterarqtd(1, '+')"><i class="bi bi-plus-square"></i></span>
+        </td>
+        <td id="total_1">0</td>
+    </tr>
+     <tr>
+        <td><img src="img/notebook.jpeg" alt="produto 2" width="200"></td>
+        <td>
+        <div>asus go 15</div>
+         <div><span class="produto-item">codigo:</span>371342637</div>
+        <div><span class="produto-item">cor:</span>cinza</div>
+        </td>
+        <td id="valor_2">R$3.000</td>
+        <td>
+        <span class="badge bg-danger" onclick="alterarqtd(2, '-')"><i class="bi bi-dash-square"></i></span>
+         <span id="qtd_2">0</span>
+        <span class="badge bg-success" onclick="alterarqtd(2, '+')"><i class="bi bi-plus-square"></i></span>
+        </td>
+        <td id="total_2">0</td>
+    </tr>
+     <tr>
+        <td><img src="img/relogio.jpeg" alt="produto 3" width="200"></td>
+        <td>
+        <div>smartwhatch</div>
+         <div><span class="produto-item">codigo:</span>392147263</div>
+        <div><span class="produto-item">cor:</span>cinza/branco</div>
+        </td>
+        <td id="valor_3">R$800</td>
+        <td>
+         <span class="badge bg-danger" onclick="alterarqtd(3, '-')"><i class="bi bi-dash-square"></i></span>
+         <span id="qtd_3">0</span>
+        <span class="badge bg-success" onclick="alterarqtd(3, '+')"><i class="bi bi-plus-square"></i></span>
+        </td>
+        <td id="total_3">0</td>
+    </tr>
+     <tr>
+        <td><img src="img/fone.jpeg" alt="produto 4" width="200"></td>
+        <td>
+        <div>qcy t24</div>
+      <div><span class="produto-item">codigo:</span>146842637</div>
+        <div><span class="produto-item">cor:</span>Branco</div>
+        </td>
+        <td id="valor_4">R$300</td>
+        <td>
+         <span class="badge bg-danger" onclick="alterarqtd(4, '-')"><i class="bi bi-dash-square"></i></span>
+         <span id="qtd_4">0</span>
+        <span class="badge bg-success" onclick="alterarqtd(4, '+')"><i class="bi bi-plus-square"></i></span>
+        </td>
+        <td id="total_4">0</td>
+    </tr>
+</tbody>
+</table>
+
+<footer  class="text-center">
+    <span><i class="bi bi-cart"></i> subtotal:<span id="subtotal">R$ 0</span></span>
+</footer>
+</div>
+</body>
+</html>
