@@ -62,8 +62,8 @@ lojinha-da-unidade/
 Não precisa instalar nada. Só clonar e abrir o arquivo no navegador:
 
 ```bash
-git clone https://github.com/seu-usuario/lojinha-da-unidade.git
-cd lojinha-da-unidade
+git clone https://github.com/gelane-dev/carrinnho-de-compras.git
+cd carrinho-de-compras
 ```
 
 Depois é só abrir o `index.html` no navegador. Se estiver no VS Code, recomendo usar a extensão **Live Server** para ver as alterações em tempo real.
@@ -74,10 +74,10 @@ Depois é só abrir o `index.html` no navegador. Se estiver no VS Code, recomend
 
 O projeto está publicado pelo GitHub Pages:
 
-🔗 **[https://seu-usuario.github.io/lojinha-da-unidade](https://seu-usuario.github.io/lojinha-da-unidade)**
+🔗 **[https://gelane-dev.github.io/carrinho-de-compras](https://seu-usuario.github.io/lojinha-da-unidade)**
 
 ---
 
 ## 👨‍💻 Autor
 
-Feito por **[Seu Nome](https://github.com/seu-usuario)** — estudante de ADS
+Feito por **[Seu Nome](https://github.com/gelane-dev)** — estudante de ADS
