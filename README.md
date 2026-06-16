@@ -80,4 +80,4 @@ O projeto está publicado pelo GitHub Pages:
 
 ## 👨‍💻 Autor
 
-Feito por **[Seu Nome](https://github.com/gelane-dev)** — estudante de ADS
+Feito por **[leonardo gelane](https://github.com/gelane-dev)** — estudante de ADS
